@@ -15,52 +15,57 @@ Hands-on security projects built from cryptography fundamentals to network recon
 
 ---
 
-## 🎯 About This Repository
+## About This Repository
 
-This repository is both:
+This repository serves two purposes:
 
-1. **My personal cybersecurity portfolio** — practical tools demonstrating authentication, cryptography, networking, and defensive concepts.
-2. **A beginner-friendly learning path** — each project contains its own `README.md` explaining what it does, how to run it, example output, security lessons learned, limitations, and ethical notes.
+1. **Personal Cybersecurity Portfolio** — practical Python tools demonstrating cryptography, password storage, and network reconnaissance.
+2. **Beginner-Friendly Learning Resource** — standalone projects with documentation covering usage, security lessons, limitations, and ethical guidelines.
+
+Each project folder contains its own `README.md` with setup instructions, example output, and security concepts.
 
 ---
 
-## 🚀 Projects
+## Projects
 
 ### Phase 1 — Basics (Cryptography & Authentication)
 
-| # | Project | Focus | Status |
-|:--|:--------|:------|:------:|
-| **01** | [Password Strength Checker](./01-password-strength-checker/) | Entropy, common-password blocking, `getpass` | ✅ |
-| **03** | [Caesar Cipher Tool](./03-caesar-cipher-tool/) | Classical crypto, brute force, tiny keyspace | ✅ |
-| **04** | [File Encryption Tool](./04-file-encryption-tool/) | PBKDF2 KDF, Fernet authenticated encryption, `venv` | ✅ |
-| **07** | [Login System with Hashing](./07-login-system-with-hashing/) | Salted PBKDF2, constant-time compare, JSON store | ✅ |
-| **10** | [Hash Generator Tool](./10-hash-generator-tool/) | SHA-256, MD5/SHA-1 comparison, avalanche effect | ✅ |
+| # | Project | Concepts Demonstrated | Status | Code |
+|:--|:--------|:----------------------|:------:|:----:|
+| **01** | [Password Strength Checker](./01-password-strength-checker/) | Entropy heuristics, common-password blocklist, `getpass` | Complete | [View](./01-password-strength-checker/password_checker.py) |
+| **03** | [Caesar Cipher Tool](./03-caesar-cipher-tool/) | Classical substitution, brute force, small keyspace | Complete | [View](./03-caesar-cipher-tool/caesar_cipher.py) |
+| **04** | [File Encryption Tool](./04-file-encryption-tool/) | PBKDF2-HMAC-SHA256 KDF, Fernet authenticated encryption, `venv` | Complete | [View](./04-file-encryption-tool/file_encryptor.py) |
+| **07** | [Login System with Hashing](./07-login-system-with-hashing/) | Per-user salting, 100k-iteration PBKDF2, constant-time comparison | Complete | [View](./07-login-system-with-hashing/login_system.py) |
+| **10** | [Hash Generator Tool](./10-hash-generator-tool/) | SHA-256 / MD5 / SHA-1 comparison, avalanche effect, chunked file hashing | Complete | [View](./10-hash-generator-tool/hash_generator.py) |
 
 ### Phase 2 — Networking (Reconnaissance & Protocols)
 
-| # | Project | Focus | Status |
-|:--|:--------|:------|:------:|
-| **05** | [Simple Port Scanner](./05-simple-port-scanner/) | TCP connect scan, thread concurrency, timeouts | ✅ |
-| **08** | [IP Info Finder](./08-ip-info-finder/) | IPv4/IPv6 classification, forward & reverse DNS | ✅ |
-| **28** | DNS Lookup Tool | A/AAAA/MX/TXT/NS record queries (`dnspython`) | 🔄 Next |
+| # | Project | Concepts Demonstrated | Status | Code |
+|:--|:--------|:----------------------|:------:|:----:|
+| **05** | [Simple Port Scanner](./05-simple-port-scanner/) | TCP connect scan, socket timeouts, `ThreadPoolExecutor` concurrency | Complete | [View](./05-simple-port-scanner/port_scanner.py) |
+| **08** | [IP Info Finder](./08-ip-info-finder/) | IPv4/IPv6 classification, forward DNS, reverse PTR lookups | Complete | [View](./08-ip-info-finder/ip_info_finder.py) |
+| **28** | DNS Lookup Tool | A / AAAA / MX / TXT / NS record queries (`dnspython`) | Next | — |
 
-### Phase 3 — Web Security (OWASP Basics)
-*Planned: SQL Injection demo, XSS demo, URL/Phishing detection, file upload validation.*
+---
 
-### Phase 4 — Detection & Monitoring
-*Planned: Log analyzer, file integrity checker, IDS/SIEM concepts.*
+## Project Roadmap
 
-### Phase 5 — Advanced
-*Planned: Combined security tooling and lab simulations.*
+| Phase | Focus | Status |
+|:------|:------|:-------|
+| **Phase 1** | Basics: Hashing, Encryption, Password Storage | Complete |
+| **Phase 2** | Networking: Ports, IP/DNS, Scanning, Packets | In Progress |
+| **Phase 3** | Web Security: OWASP Top 10 (Offense & Defense) | Planned |
+| **Phase 4** | Detection: Logs, File Integrity, IDS/SIEM | Planned |
+| **Phase 5** | Advanced: Combined Tools & Simulations | Planned |
 
 ---
 
 <details>
-<summary><strong>📚 For Learners — How to use this repo</strong></summary>
+<summary><strong>For Learners — How to use this repository</strong></summary>
 
 <br>
 
-If you are learning cybersecurity and want practical projects:
+If you are learning cybersecurity and want hands-on practice:
 
 1. Clone the repository:
 
@@ -68,27 +73,19 @@ If you are learning cybersecurity and want practical projects:
 
 2. Pick a project from the tables above and open its folder.
 3. Read that project's `README.md` first.
-4. Run the tool locally and study the code.
-5. Rebuild it from scratch in your own repo, then write your own README explaining what you learned.
-
-### Recommended learning order
-- **Basics:** hashing, encryption, password storage (`01`, `03`, `04`, `07`, `10`)
-- **Networking:** ports, IP addresses, DNS (`05`, `08`, `28`)
-- **Web:** OWASP fundamentals
-- **Detection:** logs, integrity, SIEM/IDS
-- **Advanced:** combine tools into larger simulations
+4. Run the tool locally and inspect the code.
+5. Rebuild it from scratch in your own repository and write your own README documenting what you learned.
 
 </details>
 
 <details>
-<summary><strong>⚠️ Ethics & Safety Disclaimer</strong></summary>
+<summary><strong>Security, Ethics & Disclaimer</strong></summary>
 
 <br>
 
 - All tools are for **educational purposes and authorized testing only**.
-- Only run network scanners or recon tools against **localhost (`127.0.0.1`)** or systems you own or have explicit written permission to test.
-- Never use these tools against third-party systems without authorization.
-- Do not commit real credentials or `.env` secrets (credential stores are ignored via `.gitignore`).
+- Only run network scanners or reconnaissance tools against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
+- Do not commit credentials, private keys, or sensitive test data. Local secret stores and virtual environments (`.venv/`, `users.json`, `*.enc`) are excluded via `.gitignore`.
 
 </details>
 
@@ -96,6 +93,6 @@ If you are learning cybersecurity and want practical projects:
 
 <div align="center">
 
-**License:** [MIT](./LICENSE) © 2026 Bradley Ongori
+**License:** [MIT](./LICENSE) · Copyright (c) 2026 Bradley Ongori
 
 </div>
