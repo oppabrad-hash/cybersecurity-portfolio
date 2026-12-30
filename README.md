@@ -1,2 +1,2 @@
-# cybersecurity-portfolio-1
+# cybersecurity-portfolio
 My cybersecurity learning projects
