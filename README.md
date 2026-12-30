@@ -1,2 +1,9 @@
-# cybersecurity-portfolio
-My cybersecurity learning projects
+# Cybersecurity Portfolio
+
+Hands-on cybersecurity projects built while progressing from fundamentals to detection and defensive tooling.
+
+## Projects
+
+| # | Project | Domain | Status |
+|---|---------|--------|--------|
+| 01 | [Password Strength Checker](./01-password-strength-checker/) | Authentication / Cryptography | Complete |
