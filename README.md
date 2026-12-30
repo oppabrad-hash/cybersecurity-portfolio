@@ -19,3 +19,4 @@ Hands-on cybersecurity projects built while progressing from fundamentals to det
 | # | Project | Domain | Status |
 |---|---------|--------|--------|
 | 05 | [Simple Port Scanner](./05-simple-port-scanner/) | Network Reconnaissance / TCP | Complete |
+| 08 | [IP Info Finder](./08-ip-info-finder/) | IP Classification / DNS Lookup | Complete |
