@@ -28,7 +28,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 
 ## Projects
 
-### Phase 1 — Basics (Cryptography & Authentication) ✅
+### Phase 1 — Basics (Cryptography & Authentication)
 
 | # | Project | Concepts Demonstrated | Status | Code |
 |:--|:--------|:----------------------|:------:|:----:|
@@ -38,7 +38,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **07** | [Login System with Hashing](./07-login-system-with-hashing/) | Per-user salting, 100k-iteration PBKDF2, constant-time comparison | Complete | [View](./07-login-system-with-hashing/login_system.py) |
 | **10** | [Hash Generator Tool](./10-hash-generator-tool/) | SHA-256 / MD5 / SHA-1 comparison, avalanche effect, chunked file hashing | Complete | [View](./10-hash-generator-tool/hash_generator.py) |
 
-### Phase 2 — Networking (Reconnaissance & Protocols) ✅
+### Phase 2 — Networking (Reconnaissance & Protocols)
 
 | # | Project | Concepts Demonstrated | Status | Code |
 |:--|:--------|:----------------------|:------:|:----:|
