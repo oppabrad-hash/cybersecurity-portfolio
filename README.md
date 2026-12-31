@@ -53,6 +53,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 
 | # | Project | Concepts Demonstrated | Status | Code |
 |:--|:--------|:----------------------|:------:|:----:|
+| **11** | [Secure File Upload System](./11-secure-file-upload/) | Extension allowlist, `secure_filename`, random names, size cap, path containment | Complete | [View](./11-secure-file-upload/app.py) |
 | **12** | [SQL Injection Demo App](./12-sql-injection-demo/) | Vulnerable f-string SQL vs parameterized queries (Flask + SQLite) | Complete | [View](./12-sql-injection-demo/app.py) |
 | **13** | [XSS Attack Demo](./13-xss-attack-demo/) | Raw HTML injection vs `html.escape` output encoding + CSP header | Complete | [View](./13-xss-attack-demo/app.py) |
 
@@ -95,7 +96,7 @@ If you are learning cybersecurity and want hands-on practice:
 
 - All tools are for **educational purposes and authorized testing only**.
 - Only run network scanners, packet sniffers, reconnaissance tools, or vulnerable web demos against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
-- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, and virtual environments (`.venv/`, `users.json`, `users.db`, `*.enc`) are excluded via `.gitignore`.
+- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, and virtual environments (`.venv/`, `users.json`, `users.db`, `uploads/`, `*.enc`) are excluded via `.gitignore`.
 
 </details>
 
