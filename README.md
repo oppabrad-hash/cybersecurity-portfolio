@@ -44,6 +44,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 |:--|:--------|:----------------------|:------:|:----:|
 | **05** | [Simple Port Scanner](./05-simple-port-scanner/) | TCP connect scan, socket timeouts, `ThreadPoolExecutor` concurrency | Complete | [View](./05-simple-port-scanner/port_scanner.py) |
 | **08** | [IP Info Finder](./08-ip-info-finder/) | IPv4/IPv6 classification, forward DNS, reverse PTR lookups | Complete | [View](./08-ip-info-finder/ip_info_finder.py) |
+| **09** | [Network Packet Sniffer](./09-network-packet-sniffer/) | Raw `AF_PACKET` sockets, Ethernet/IPv4/TCP/UDP header parsing | Complete | [View](./09-network-packet-sniffer/packet_sniffer.py) |
 | **21** | [Network Scanner Tool](./21-network-scanner-tool/) | CIDR expansion, TCP host discovery, safety caps, concurrency | Complete | [View](./21-network-scanner-tool/network_scanner.py) |
 | **28** | [DNS Lookup Tool](./28-dns-lookup-tool/) | A / AAAA / MX / TXT / NS / CNAME / SOA queries (`dnspython`) | Complete | [View](./28-dns-lookup-tool/dns_lookup.py) |
 
@@ -85,7 +86,7 @@ If you are learning cybersecurity and want hands-on practice:
 <br>
 
 - All tools are for **educational purposes and authorized testing only**.
-- Only run network scanners or reconnaissance tools against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
+- Only run network scanners, packet sniffers, or reconnaissance tools against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
 - Do not commit credentials, private keys, or sensitive test data. Local secret stores and virtual environments (`.venv/`, `users.json`, `*.enc`) are excluded via `.gitignore`.
 
 </details>
