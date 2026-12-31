@@ -54,6 +54,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | # | Project | Concepts Demonstrated | Status | Code |
 |:--|:--------|:----------------------|:------:|:----:|
 | **12** | [SQL Injection Demo App](./12-sql-injection-demo/) | Vulnerable f-string SQL vs parameterized queries (Flask + SQLite) | Complete | [View](./12-sql-injection-demo/app.py) |
+| **13** | [XSS Attack Demo](./13-xss-attack-demo/) | Raw HTML injection vs `html.escape` output encoding + CSP header | Complete | [View](./13-xss-attack-demo/app.py) |
 
 ---
 
