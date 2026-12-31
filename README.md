@@ -57,6 +57,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **11** | [Secure File Upload System](./11-secure-file-upload/) | Extension allowlist, `secure_filename`, random names, size cap, path containment | Complete | [View](./11-secure-file-upload/app.py) |
 | **12** | [SQL Injection Demo App](./12-sql-injection-demo/) | Vulnerable f-string SQL vs parameterized queries (Flask + SQLite) | Complete | [View](./12-sql-injection-demo/app.py) |
 | **13** | [XSS Attack Demo](./13-xss-attack-demo/) | Raw HTML injection vs `html.escape` output encoding + CSP header | Complete | [View](./13-xss-attack-demo/app.py) |
+| **18** | [URL Scanner Tool](./18-url-scanner-tool/) | URL component breakdown, percent-encoding, redirect chain, security headers | Complete | [View](./18-url-scanner-tool/url_scanner.py) |
 | **26** | [Session Hijacking Demo](./26-session-hijacking-demo/) | Predictable vs random session IDs, `HttpOnly`/`SameSite`, expiry, rotation, logout | Complete | [View](./26-session-hijacking-demo/app.py) |
 
 ---
@@ -67,7 +68,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 |:------|:------|:-------|
 | **Phase 1** | Basics: Hashing, Encryption, Password Storage | Complete |
 | **Phase 2** | Networking: Ports, IP/DNS, Scanning, Packets, Firewalls | Complete |
-| **Phase 3** | Web Security: OWASP Top 10 (Offense & Defense) | In Progress |
+| **Phase 3** | Web Security: OWASP Top 10 (Offense & Defense) | Complete |
 | **Phase 4** | Detection: Logs, File Integrity, IDS/SIEM | Planned |
 | **Phase 5** | Advanced: Combined Tools & Simulations | Planned |
 
