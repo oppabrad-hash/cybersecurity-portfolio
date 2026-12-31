@@ -4,7 +4,7 @@
 
 **Bradley Ongori** · [`@oppabrad-hash`](https://github.com/oppabrad-hash)
 
-Hands-on security projects built from cryptography fundamentals to network reconnaissance and defensive tooling.
+Hands-on security projects built from cryptography fundamentals to network reconnaissance, web security, and defensive tooling.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -19,7 +19,7 @@ Hands-on security projects built from cryptography fundamentals to network recon
 
 This repository serves two purposes:
 
-1. **Personal Cybersecurity Portfolio** — practical Python tools demonstrating cryptography, password storage, and network reconnaissance.
+1. **Personal Cybersecurity Portfolio** — practical Python tools demonstrating cryptography, password storage, network reconnaissance, and web security.
 2. **Beginner-Friendly Learning Resource** — standalone projects with documentation covering usage, security lessons, limitations, and ethical guidelines.
 
 Each project folder contains its own `README.md` with setup instructions, example output, and security concepts.
@@ -49,6 +49,12 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **21** | [Network Scanner Tool](./21-network-scanner-tool/) | CIDR expansion, TCP host discovery, safety caps, concurrency | Complete | [View](./21-network-scanner-tool/network_scanner.py) |
 | **28** | [DNS Lookup Tool](./28-dns-lookup-tool/) | A / AAAA / MX / TXT / NS / CNAME / SOA queries (`dnspython`) | Complete | [View](./28-dns-lookup-tool/dns_lookup.py) |
 
+### Phase 3 — Web Security (OWASP Basics)
+
+| # | Project | Concepts Demonstrated | Status | Code |
+|:--|:--------|:----------------------|:------:|:----:|
+| **12** | [SQL Injection Demo App](./12-sql-injection-demo/) | Vulnerable f-string SQL vs parameterized queries (Flask + SQLite) | Complete | [View](./12-sql-injection-demo/app.py) |
+
 ---
 
 ## Project Roadmap
@@ -57,7 +63,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 |:------|:------|:-------|
 | **Phase 1** | Basics: Hashing, Encryption, Password Storage | Complete |
 | **Phase 2** | Networking: Ports, IP/DNS, Scanning, Packets, Firewalls | Complete |
-| **Phase 3** | Web Security: OWASP Top 10 (Offense & Defense) | Planned |
+| **Phase 3** | Web Security: OWASP Top 10 (Offense & Defense) | In Progress |
 | **Phase 4** | Detection: Logs, File Integrity, IDS/SIEM | Planned |
 | **Phase 5** | Advanced: Combined Tools & Simulations | Planned |
 
@@ -87,8 +93,8 @@ If you are learning cybersecurity and want hands-on practice:
 <br>
 
 - All tools are for **educational purposes and authorized testing only**.
-- Only run network scanners, packet sniffers, or reconnaissance tools against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
-- Do not commit credentials, private keys, or sensitive test data. Local secret stores and virtual environments (`.venv/`, `users.json`, `*.enc`) are excluded via `.gitignore`.
+- Only run network scanners, packet sniffers, reconnaissance tools, or vulnerable web demos against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
+- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, and virtual environments (`.venv/`, `users.json`, `users.db`, `*.enc`) are excluded via `.gitignore`.
 
 </details>
 
