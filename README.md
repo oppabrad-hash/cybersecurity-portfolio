@@ -44,7 +44,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 |:--|:--------|:----------------------|:------:|:----:|
 | **05** | [Simple Port Scanner](./05-simple-port-scanner/) | TCP connect scan, socket timeouts, `ThreadPoolExecutor` concurrency | Complete | [View](./05-simple-port-scanner/port_scanner.py) |
 | **08** | [IP Info Finder](./08-ip-info-finder/) | IPv4/IPv6 classification, forward DNS, reverse PTR lookups | Complete | [View](./08-ip-info-finder/ip_info_finder.py) |
-| **28** | DNS Lookup Tool | A / AAAA / MX / TXT / NS record queries (`dnspython`) | Next | — |
+| **28** | [DNS Lookup Tool](./28-dns-lookup-tool/) | A / AAAA / MX / TXT / NS / CNAME / SOA queries (`dnspython`) | Complete | [View](./28-dns-lookup-tool/dns_lookup.py) |
 
 ---
 
