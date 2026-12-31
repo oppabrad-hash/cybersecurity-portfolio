@@ -1,0 +1,53 @@
+{
+  "default_policy": "DENY",
+  "rules": [
+    {
+      "name": "Allow loopback traffic",
+      "action": "ALLOW",
+      "src": "127.0.0.0/8",
+      "dst": "127.0.0.0/8",
+      "proto": "any",
+      "port": "any"
+    },
+    {
+      "name": "Allow LAN SSH",
+      "action": "ALLOW",
+      "src": "192.168.1.0/24",
+      "dst": "any",
+      "proto": "TCP",
+      "port": 22
+    },
+    {
+      "name": "Allow web HTTP/HTTPS",
+      "action": "ALLOW",
+      "src": "any",
+      "dst": "10.0.0.5",
+      "proto": "TCP",
+      "port": [80, 443]
+    },
+    {
+      "name": "Block Telnet everywhere",
+      "action": "DENY",
+      "src": "any",
+      "dst": "any",
+      "proto": "TCP",
+      "port": 23
+    },
+    {
+      "name": "Block ICMP from public internet",
+      "action": "DENY",
+      "src": "0.0.0.0/0",
+      "dst": "any",
+      "proto": "ICMP",
+      "port": "any"
+    },
+    {
+      "name": "Redundant block LAN telnet",
+      "action": "DENY",
+      "src": "192.168.1.0/24",
+      "dst": "any",
+      "proto": "TCP",
+      "port": 23
+    }
+  ]
+}

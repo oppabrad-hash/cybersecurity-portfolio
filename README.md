@@ -28,7 +28,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 
 ## Projects
 
-### Phase 1 — Basics (Cryptography & Authentication)
+### Phase 1 — Basics (Cryptography & Authentication) ✅
 
 | # | Project | Concepts Demonstrated | Status | Code |
 |:--|:--------|:----------------------|:------:|:----:|
@@ -38,13 +38,14 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **07** | [Login System with Hashing](./07-login-system-with-hashing/) | Per-user salting, 100k-iteration PBKDF2, constant-time comparison | Complete | [View](./07-login-system-with-hashing/login_system.py) |
 | **10** | [Hash Generator Tool](./10-hash-generator-tool/) | SHA-256 / MD5 / SHA-1 comparison, avalanche effect, chunked file hashing | Complete | [View](./10-hash-generator-tool/hash_generator.py) |
 
-### Phase 2 — Networking (Reconnaissance & Protocols)
+### Phase 2 — Networking (Reconnaissance & Protocols) ✅
 
 | # | Project | Concepts Demonstrated | Status | Code |
 |:--|:--------|:----------------------|:------:|:----:|
 | **05** | [Simple Port Scanner](./05-simple-port-scanner/) | TCP connect scan, socket timeouts, `ThreadPoolExecutor` concurrency | Complete | [View](./05-simple-port-scanner/port_scanner.py) |
 | **08** | [IP Info Finder](./08-ip-info-finder/) | IPv4/IPv6 classification, forward DNS, reverse PTR lookups | Complete | [View](./08-ip-info-finder/ip_info_finder.py) |
 | **09** | [Network Packet Sniffer](./09-network-packet-sniffer/) | Raw `AF_PACKET` sockets, Ethernet/IPv4/TCP/UDP header parsing | Complete | [View](./09-network-packet-sniffer/packet_sniffer.py) |
+| **16** | [Firewall Rule Simulator](./16-firewall-rule-simulator/) | First-match evaluation, default-deny, shadowed-rule auditing | Complete | [View](./16-firewall-rule-simulator/firewall_simulator.py) |
 | **21** | [Network Scanner Tool](./21-network-scanner-tool/) | CIDR expansion, TCP host discovery, safety caps, concurrency | Complete | [View](./21-network-scanner-tool/network_scanner.py) |
 | **28** | [DNS Lookup Tool](./28-dns-lookup-tool/) | A / AAAA / MX / TXT / NS / CNAME / SOA queries (`dnspython`) | Complete | [View](./28-dns-lookup-tool/dns_lookup.py) |
 
@@ -55,7 +56,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | Phase | Focus | Status |
 |:------|:------|:-------|
 | **Phase 1** | Basics: Hashing, Encryption, Password Storage | Complete |
-| **Phase 2** | Networking: Ports, IP/DNS, Scanning, Packets | In Progress |
+| **Phase 2** | Networking: Ports, IP/DNS, Scanning, Packets, Firewalls | Complete |
 | **Phase 3** | Web Security: OWASP Top 10 (Offense & Defense) | Planned |
 | **Phase 4** | Detection: Logs, File Integrity, IDS/SIEM | Planned |
 | **Phase 5** | Advanced: Combined Tools & Simulations | Planned |
