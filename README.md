@@ -69,6 +69,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **22** | [Basic IDS](./22-basic-ids/) | Signature rules, sliding-window port scan & flood detection, alert deduplication | Complete | [View](./22-basic-ids/ids.py) |
 | **37** | [Basic SIEM](./37-basic-siem/) | Multi-source alert ingestion, time-window correlation, incident escalation & timeline | Complete | [View](./37-basic-siem/siem.py) |
 | **41** | [Alert Notification Simulator](./41-alert-notification-simulator/) | Severity routing, cooldown suppression, JSONL audit outbox | Complete | [View](./41-alert-notification-simulator/notifier.py) |
+| **42** | [Incident Response Playbook](./42-incident-response-playbook/) | Playbook mapping, NIST-style phases, Markdown case report generator | Complete | [View](./42-incident-response-playbook/playbook.py) |
 
 ---
 
@@ -79,7 +80,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **Phase 1** | Basics: Hashing, Encryption, Password Storage | Complete |
 | **Phase 2** | Networking: Ports, IP/DNS, Scanning, Packets, Firewalls | Complete |
 | **Phase 3** | Web Security: OWASP Top 10 (Offense & Defense) | Complete |
-| **Phase 4** | Detection: Logs, File Integrity, IDS/SIEM | In Progress |
+| **Phase 4** | Detection: Logs, File Integrity, IDS/SIEM, IR Playbooks | Complete |
 | **Phase 5** | Advanced: Combined Tools & Simulations | Planned |
 
 ---
@@ -109,7 +110,7 @@ If you are learning cybersecurity and want hands-on practice:
 
 - All tools are for **educational purposes and authorized testing only**.
 - Only run network scanners, packet sniffers, reconnaissance tools, or vulnerable web demos against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
-- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, baselines, outboxes, and virtual environments (`.venv/`, `users.json`, `users.db`, `uploads/`, `baseline.json`, `notifications_outbox.jsonl`, `*.enc`) are excluded via `.gitignore`.
+- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, baselines, outboxes, case reports, and virtual environments (`.venv/`, `users.json`, `users.db`, `uploads/`, `baseline.json`, `notifications_outbox.jsonl`, `case_report.md`, `*.enc`) are excluded via `.gitignore`.
 
 </details>
 
