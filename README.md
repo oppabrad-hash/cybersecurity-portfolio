@@ -19,7 +19,7 @@ Hands-on security projects built from cryptography fundamentals to network recon
 
 This repository serves two purposes:
 
-1. **Personal Cybersecurity Portfolio** — practical Python tools demonstrating cryptography, password storage, network reconnaissance, and web security.
+1. **Personal Cybersecurity Portfolio** — practical Python tools demonstrating cryptography, password storage, network reconnaissance, web security, and defensive log analysis.
 2. **Beginner-Friendly Learning Resource** — standalone projects with documentation covering usage, security lessons, limitations, and ethical guidelines.
 
 Each project folder contains its own `README.md` with setup instructions, example output, and security concepts.
@@ -60,6 +60,12 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **18** | [URL Scanner Tool](./18-url-scanner-tool/) | URL component breakdown, percent-encoding, redirect chain, security headers | Complete | [View](./18-url-scanner-tool/url_scanner.py) |
 | **26** | [Session Hijacking Demo](./26-session-hijacking-demo/) | Predictable vs random session IDs, `HttpOnly`/`SameSite`, expiry, rotation, logout | Complete | [View](./26-session-hijacking-demo/app.py) |
 
+### Phase 4 — Detection & Monitoring
+
+| # | Project | Concepts Demonstrated | Status | Code |
+|:--|:--------|:----------------------|:------:|:----:|
+| **15** | [Log Analyzer Tool](./15-log-analyzer-tool/) | CLF log parsing, URL decoding, brute-force, SQLi/XSS/traversal detection | Complete | [View](./15-log-analyzer-tool/log_analyzer.py) |
+
 ---
 
 ## Project Roadmap
@@ -69,7 +75,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **Phase 1** | Basics: Hashing, Encryption, Password Storage | Complete |
 | **Phase 2** | Networking: Ports, IP/DNS, Scanning, Packets, Firewalls | Complete |
 | **Phase 3** | Web Security: OWASP Top 10 (Offense & Defense) | Complete |
-| **Phase 4** | Detection: Logs, File Integrity, IDS/SIEM | Planned |
+| **Phase 4** | Detection: Logs, File Integrity, IDS/SIEM | In Progress |
 | **Phase 5** | Advanced: Combined Tools & Simulations | Planned |
 
 ---
