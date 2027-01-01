@@ -1,0 +1,4 @@
+monitored_dir/
+baseline.json
+__pycache__/
+*.pyc

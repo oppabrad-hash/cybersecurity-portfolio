@@ -19,7 +19,7 @@ Hands-on security projects built from cryptography fundamentals to network recon
 
 This repository serves two purposes:
 
-1. **Personal Cybersecurity Portfolio** — practical Python tools demonstrating cryptography, password storage, network reconnaissance, web security, and defensive log analysis.
+1. **Personal Cybersecurity Portfolio** — practical Python tools demonstrating cryptography, password storage, network reconnaissance, web security, and defensive monitoring.
 2. **Beginner-Friendly Learning Resource** — standalone projects with documentation covering usage, security lessons, limitations, and ethical guidelines.
 
 Each project folder contains its own `README.md` with setup instructions, example output, and security concepts.
@@ -65,6 +65,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | # | Project | Concepts Demonstrated | Status | Code |
 |:--|:--------|:----------------------|:------:|:----:|
 | **15** | [Log Analyzer Tool](./15-log-analyzer-tool/) | CLF log parsing, URL decoding, brute-force, SQLi/XSS/traversal detection | Complete | [View](./15-log-analyzer-tool/log_analyzer.py) |
+| **19** | [File Integrity Checker](./19-file-integrity-checker/) | SHA-256 baselines, modified/added/deleted detection, chunked hashing | Complete | [View](./19-file-integrity-checker/integrity_checker.py) |
 
 ---
 
@@ -105,7 +106,7 @@ If you are learning cybersecurity and want hands-on practice:
 
 - All tools are for **educational purposes and authorized testing only**.
 - Only run network scanners, packet sniffers, reconnaissance tools, or vulnerable web demos against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
-- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, and virtual environments (`.venv/`, `users.json`, `users.db`, `uploads/`, `*.enc`) are excluded via `.gitignore`.
+- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, baselines, and virtual environments (`.venv/`, `users.json`, `users.db`, `uploads/`, `baseline.json`, `*.enc`) are excluded via `.gitignore`.
 
 </details>
 
