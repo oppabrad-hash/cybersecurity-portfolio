@@ -66,6 +66,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 |:--|:--------|:----------------------|:------:|:----:|
 | **15** | [Log Analyzer Tool](./15-log-analyzer-tool/) | CLF log parsing, URL decoding, brute-force, SQLi/XSS/traversal detection | Complete | [View](./15-log-analyzer-tool/log_analyzer.py) |
 | **19** | [File Integrity Checker](./19-file-integrity-checker/) | SHA-256 baselines, modified/added/deleted detection, chunked hashing | Complete | [View](./19-file-integrity-checker/integrity_checker.py) |
+| **22** | [Basic IDS](./22-basic-ids/) | Signature rules, sliding-window port scan & flood detection, alert deduplication | Complete | [View](./22-basic-ids/ids.py) |
 
 ---
 
