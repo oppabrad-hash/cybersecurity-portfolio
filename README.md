@@ -68,6 +68,7 @@ Each project folder contains its own `README.md` with setup instructions, exampl
 | **19** | [File Integrity Checker](./19-file-integrity-checker/) | SHA-256 baselines, modified/added/deleted detection, chunked hashing | Complete | [View](./19-file-integrity-checker/integrity_checker.py) |
 | **22** | [Basic IDS](./22-basic-ids/) | Signature rules, sliding-window port scan & flood detection, alert deduplication | Complete | [View](./22-basic-ids/ids.py) |
 | **37** | [Basic SIEM](./37-basic-siem/) | Multi-source alert ingestion, time-window correlation, incident escalation & timeline | Complete | [View](./37-basic-siem/siem.py) |
+| **41** | [Alert Notification Simulator](./41-alert-notification-simulator/) | Severity routing, cooldown suppression, JSONL audit outbox | Complete | [View](./41-alert-notification-simulator/notifier.py) |
 
 ---
 
@@ -108,7 +109,7 @@ If you are learning cybersecurity and want hands-on practice:
 
 - All tools are for **educational purposes and authorized testing only**.
 - Only run network scanners, packet sniffers, reconnaissance tools, or vulnerable web demos against `localhost` (`127.0.0.1`) or systems you own or have explicit written permission to test.
-- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, baselines, and virtual environments (`.venv/`, `users.json`, `users.db`, `uploads/`, `baseline.json`, `*.enc`) are excluded via `.gitignore`.
+- Do not commit credentials, private keys, or sensitive test data. Local secret stores, databases, baselines, outboxes, and virtual environments (`.venv/`, `users.json`, `users.db`, `uploads/`, `baseline.json`, `notifications_outbox.jsonl`, `*.enc`) are excluded via `.gitignore`.
 
 </details>
 

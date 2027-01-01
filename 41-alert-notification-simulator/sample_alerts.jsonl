@@ -1,0 +1,8 @@
+{"ts": 1767261601.0, "src_ip": "203.0.113.99", "severity": "CRITICAL", "rule": "SQL Injection attempt", "detail": "path=/login?user=admin' OR '1'='1"}
+{"ts": 1767261602.0, "src_ip": "203.0.113.99", "severity": "HIGH", "rule": "XSS attempt", "detail": "path=/search?q=<script>alert(1)</script>"}
+{"ts": 1767261605.0, "src_ip": "203.0.113.99", "severity": "CRITICAL", "rule": "SQL Injection attempt", "detail": "duplicate burst hit 1"}
+{"ts": 1767261610.0, "src_ip": "203.0.113.99", "severity": "CRITICAL", "rule": "SQL Injection attempt", "detail": "duplicate burst hit 2"}
+{"ts": 1767261620.0, "src_ip": "203.0.113.50", "severity": "MEDIUM", "rule": "Port Scan detected", "detail": "probed 8 distinct ports"}
+{"ts": 1767261625.0, "src_ip": "198.51.100.22", "severity": "MEDIUM", "rule": "Connection Flood detected", "detail": "15 events within 2s"}
+{"ts": 1767261630.0, "src_ip": "10.0.0.15", "severity": "HIGH", "rule": "File Modified", "detail": "config.txt hash changed"}
+{"ts": 1767261635.0, "src_ip": "10.0.0.15", "severity": "LOW", "rule": "Normal request", "detail": "GET /contact 200"}
